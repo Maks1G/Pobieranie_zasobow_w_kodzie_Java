@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Pobieranie zasobów w kodzie Java</string>
+    <string name="error_message">Wystąpił nieoczekiwany błąd.</string>
+</resources>
